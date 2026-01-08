@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title> sohard </title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;}
+body{
+background:#fff;
+color:#3b2f2f;
+scroll-behavior:smooth;
+overflow-x:hidden;
+}
+
+/* Navbar */
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:linear-gradient(to right,rgb(210,9,9),rgb(91,5,5));
+padding:15px;
+text-align:center;
+z-index:1000;
+border-bottom:2px solid #d4af37;
+}
+nav a{
+color:#fff;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Sections */
+section{
+min-height:100vh;
+padding:120px 20px 60px;
+text-align:center;
+background:radial-gradient(rgb(223,242,243),rgb(0,0,0));
+}
+
+h2{font-size:100px;color:#fff;}
+p{font-size:50px;font-weight:bolder;}
+
+/* Cards */
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+padding:40px 0;
+}
+
+.card{
+width:200px;
+height:250px;
+border-radius:20px;
+cursor:pointer;
+position:relative;
+box-shadow:0 15px 35px rgba(0,0,0,.3);
+border:2px solid #9c0808;
+perspective:1000px;
+}
+
+/* نفس الجريدنت */
+.card:nth-child(1){background:linear-gradient(135deg,#eb6f6f,#ffffff);}
+.card:nth-child(2){background:linear-gradient(135deg,#fbff00,#f5e6d3);}
+.card:nth-child(3){background:linear-gradient(135deg,#1686ff,#f7f2e0);}
+.card:nth-child(4){background:linear-gradient(135deg,#ff0099,#fff5e6);}
+
+/* Flip */
+.card-inner{
+width:100%;
+height:100%;
+position:relative;
+transform-style:preserve-3d;
+transition:.8s;
+}
+.card.flip .card-inner{transform:rotateY(180deg);}
+
+.card-face{
+position:absolute;
+width:100%;
+height:100%;
+border-radius:20px;
+backface-visibility:hidden;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+padding:20px;
+text-align:center;
+}
+
+/* Front */
+.card-front{
+background:#fff;
+color:#9c0808;
+font-size:22px;
+font-weight:bold;
+}
+
+/* Back */
+.card-back{
+transform:rotateY(180deg);
+}
+.card-back h3{font-size:22px;}
+.card-back p{font-size:15px;}
+
+/* Button */
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:12px 30px;
+border-radius:30px;
+background:#fff;
+color:#3b2f2f;
+text-decoration:none;
+font-weight:bold;
+}
+
+.as{color:#9c0808;}
+
+/* Fade */
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:.8s;
+}
+.show{
+opacity:1;
+transform:translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#path1">الكرت الأول</a>
+<a href="#path2">الكرت الثاني</a>
+<a href="#path3">الكرت الثالث</a>
+<a href="#path4">الكرت الرابع</a>
+</nav>
+
+<section id="home" class="fade">
+<marquee><h2>SOHARD</h2></marquee>
+<p>علم + مهارة + فرصة شغل</p>
+</section>
+
+<!-- PATH 1 -->
+<section id="path1" class="fade">
+<h2>المسار 1: افهم جهازك</h2>
+<p>اختيارات الموبايل – سوفت وهارد – حرارة الجهاز</p>
+<div class="container">
+
+<div class="card"><div class="card-inner">
+<div class="card-face card-front">اضغط</div>
+<div class="card-face card-back">
+<h3>اختيار الموبايل</h3>
+<p>تعرف الأنسب لاحتياجاتك قبل الشراء.</p>
+</div></div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-face card-front">اضغط</div>
+<div class="card-face card-back">
+<h3>تحديثات الجهاز</h3>
+<p>تحافظ على جهازك بدون أعطال.</p>
+</div></div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-face card-front">اضغط</div>
+<div class="card-face card-back">
+<h3>التشخيص البسيط</h3>
+<p>فرق السوفت والهارد بسهولة.</p>
+</div></div></div>
+
+</div>
+</section>
+
+<!-- PATH 2 -->
+<section id="path2" class="fade">
+<h2>المسار 2: سوفت على أرض الواقع</h2>
+<p>Web – Programming – Data – AI</p>
+<div class="container">
+
+<div class="card"><div class="card-inner">
+<div class="card-face card-front">اضغط</div>
+<div class="card-face card-back">
+<h3>Web</h3>
+<p>صفحات تراقب أداء الجهاز.</p>
+</div></div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-face card-front">اضغط</div>
+<div class="card-face card-back">
+<h3>Programming</h3>
+<p>سكريبتات عملية.</p>
+</div></div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-face card-front">اضغط</div>
+<div class="card-face card-back">
+<h3>Data Analysis</h3>
+<p>تحليل استخدام الأجهزة.</p>
+</div></div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-face card-front">اضغط</div>
+<div class="card-face card-back">
+<h3>AI Foundations</h3>
+<p>توقع الأعطال.</p>
+</div></div></div>
+
+</div>
+</section>
+
+<!-- PATH 3 -->
+<section id="path3" class="fade">
+<h2>المسار 3: صيانة ذكية</h2>
+<p>تشخيص – فهم السيستم – أعطال واقعية</p>
+<div class="container">
+
+<div class="card"><div class="card-inner">
+<div class="card-face card-front">اضغط</div>
+<div class="card-face card-back">
+<h3>تشخيص ذكي</h3>
+<p>بدون فك عشوائي.</p>
+</div></div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-face card-front">اضغط</div>
+<div class="card-face card-back">
+<h3>فهم السيستم</h3>
+<p>ربط السوفت بالهارد.</p>
+</div></div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-face card-front">اضغط</div>
+<div class="card-face card-back">
+<h3>أعطال واقعية</h3>
+<p>تحليل سلوك المستخدم.</p>
+</div></div></div>
+
+</div>
+</section>
+
+<!-- PATH 4 -->
+<section id="path4" class="fade">
+<h2>المسار 4: التطبيق</h2>
+<p>مشاريع – فرص عمل – شهادات</p>
+<div class="container">
+
+<div class="card"><div class="card-inner">
+<div class="card-face card-front">اضغط</div>
+<div class="card-face card-back">
+<h3>مشاريع حقيقية</h3>
+<p>تطبيق عملي.</p>
+</div></div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-face card-front">اضغط</div>
+<div class="card-face card-back">
+<h3>فرص عمل</h3>
+<p>مطلوب في السوق.</p>
+</div></div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-face card-front">اضغط</div>
+<div class="card-face card-back">
+<h3>شهادات عملية</h3>
+<p>مش ورق.</p>
+</div></div></div>
+
+</div>
+<a href="#" class="btn">يلا بينا</a>
+</section>
+
+<footer class="as">
+<h1 align="center">SHARK COMPANY - 01008196574 - 01096982801</h1>
+</footer>
+
+<script>
+const sections=document.querySelectorAll('.fade');
+window.addEventListener('scroll',()=>{
+sections.forEach(sec=>{
+if(sec.getBoundingClientRect().top<window.innerHeight-100){
+sec.classList.add('show');
+}
+});
+});
+sections[0].classList.add('show');
+
+document.querySelectorAll('.card').forEach(card=>{
+card.addEventListener('click',()=>{
+card.classList.toggle('flip');
+});
+});
+</script>
+
+</body>
+</html>
